@@ -1,10 +1,14 @@
-# FlietTheFish
-<img width="150" height="20" alt="a26" src="https://github.com/user-attachments/assets/e1ef511a-c087-4be0-81d4-3aff0f4a8e83" />
+# IKillpeoplewholovefish
+<br> </br><br> </br><br> </br><br> </br>
 
-**"No one changes unless someone says so."**
+<h4 align="center">₊˚⊹ Turn back if you don't believe in change. ⊹˚₊<br> </h4>
 
-<br>Scribble Scrabble scribble scrabble<br>
-Oh, the names Scribble, Scribble Jones.
+
+
+<h6 align="center">Scribble Scrabble Scribble Scrabble . . .<br>﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br><br>✎ᝰOh! the names Scribble, Scribble Jones. . .ᝰ.</h6>
+
+
+
 <br>Pronouns? He/Him, She/Her, Scribble/Scribbles<br>
 16 yo . -10 IWEC
 <br>BPD . MDD . TDAH (I am mad, I am sad, and I forget)<br>
