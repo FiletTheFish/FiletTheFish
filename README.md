@@ -5,7 +5,7 @@
 
 
 
-<h6 align="center">𝙾𝚑! 𝚃𝚑𝚎 𝚗𝚊𝚖𝚎'𝚜 𝙹𝚘𝚗𝚎𝚜, 𝚂𝚌𝚛𝚒𝚋𝚋𝚕𝚎 𝙹𝚘𝚗𝚎𝚜 . . .<br>﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br><br>✎ᝰOh! the names Scribble, Scribble Jones. . .ᝰ.</h6>
+<h6 align="center">Scribble  Scrabble  Scribble  Scrabble . . .<br>﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br><br>✎ᝰOh! the names Scribble, Scribble Jones. . .ᝰ.</h6>
 
 
 
