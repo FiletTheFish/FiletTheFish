@@ -5,7 +5,7 @@
 
 
 
-<h6 align="center">Scribble  Scrabble  Scribble  Scrabble . . .<br>﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌﹌<br><br>✎ᝰOh! the names Scribble, Scribble Jones. . .ᝰ.</h6>
+<h6 align="center">Scribble  Scrabble  Scribble  Scrabble . . .<br>___________________________________________________________<br><br>✎ᝰOh! the names Scribble, Scribble Jones. . .ᝰ.</h6>
 
 
 
